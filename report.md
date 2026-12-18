@@ -13,21 +13,15 @@ number you measured, a mistake you made. A general definition without an example
 doc/writing-the-report.md explains what each part should contain, and how it is graded.
 -->
 
-- **Name:** *your name*
-- **Email:** *your email*
-- **Education program:** *your program*
+- **Name:** Johanna Svensson
+- **Email:** johanna.svensson0220@stud.hkr.se
+- **Education program:** Datasystemutvecklingsprogrammet
 - **Group in Assignment 2:** *the group, and a link to its repo*
 - **Video:** *link to your video, 5 to 7 minutes*
 
 ## 1 What I think clean code is, version 1
 
-<!--
-Replace this comment with one to three paragraphs: what makes code easy or hard to read, test and change, in your
-own words, from the code you have met so far.
-
-Written at the end of exercise 03, before the course has said much about clean code, and committed then. Do not
-change the text afterwards: chapter 11 compares with it, and the commit shows when it was written.
--->
+I think code is easy to read when there are comments that explain what the code does and when variables have sensible names. Code becomes difficult to read when functions are too long, when there are too many loops or when the code has too many levels of indentation, making it difficult to see the bigger picture. I think good code should be easy to maintain and change without breaking other parts of the program.
 
 ## 2 The project and its tools
 
@@ -35,6 +29,10 @@ change the text afterwards: chapter 11 compares with it, and the commit shows wh
 How a Python project is set up in the course, and the tools that keep it in order: uv, poe, ruff, pytest, coverage.
 Which helped you, which got in your way, and which would you keep in your next project?
 -->
+- uv and poe: Both were new to me, but i found them quite straightforward to use.
+- ruff: Also new to me, but helpful for finding formatting issues.
+- the tests: Helpful for checking that the code does what it's supposed to do.
+- Markdown: I've used markdown before, but i had to refresh my memory to get started with writing in it again.
 
 ### What I did
 
